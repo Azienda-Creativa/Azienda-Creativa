@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="background-color: #000000; color: #ff0000; padding: 20px;">
 
   ### 🟢 OPEN TO WORK! | Based in The Netherlands
 
